@@ -1,0 +1,225 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+13:"ViewportBoundary"
+14:I[97367,["$4"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$4"],"$15"]
+17:"$Sreact.suspense"
+18:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+b:T4b3,{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://zedigital.tech/sisteme-menaxhimi-sipas-industrise.html#article","headline":"Si të zgjidhni sistemin e menaxhimit për biznesin, sipas industrisë","description":"Udhëzues blerësi për sisteme menaxhimi në Shqipëri: çfarë i duhet hotelit, restorantit, dyqanit, magazinës, klinikës dhe call center-it, plus fiskalizimi.","url":"https://zedigital.tech/sisteme-menaxhimi-sipas-industrise.html","mainEntityOfPage":"https://zedigital.tech/sisteme-menaxhimi-sipas-industrise.html","inLanguage":"sq","image":"https://zedigital.tech/og-image.png","datePublished":"2026-11-19","dateModified":"2026-11-19","author":{"@id":"https://zedigital.tech/#organization"},"publisher":{"@id":"https://zedigital.tech/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Kreu","item":"https://zedigital.tech/"},{"@type":"ListItem","position":2,"name":"Blogu","item":"https://zedigital.tech/blog.html"},{"@type":"ListItem","position":3,"name":"Si të zgjidhni sistemin e menaxhimit për biznesin, sipas industrisë","item":"https://zedigital.tech/sisteme-menaxhimi-sipas-industrise.html"}]}]}c:Tbcd,{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Cili është sistemi më i mirë i menaxhimit për një biznes në Shqipëri?","acceptedAnswer":{"@type":"Answer","text":"Nuk ka një sistem që i shkon mirë çdo biznesi. Varet nga puna e përditshme: hotelet kanë nevojë për dhoma dhe rezervime, restorantet për arkë (POS) me kuzhinë dhe stok, dyqanet dhe magazinat për inventar dhe blerje, klinikat dhe zyrat për termine dhe kartela klientësh, call center-at për lista thirrjesh. Çdo sistem duhet të punojë në shqip dhe në Lek, me TVSH-në shqiptare dhe me një zgjidhje të qartë për fiskalizimin e faturave."}},{"@type":"Question","name":"Cili është ndryshimi mes CRM-së, POS-it dhe ERP-së?","acceptedAnswer":{"@type":"Answer","text":"CRM-ja mban klientët, terminet, ofertat dhe ndjekjen e tyre. POS-i është arka ku bëhet shitja. ERP-ja lidh në një sistem shitjet, stokun, blerjet, kontabilitetin, TVSH-në dhe pagat. Një biznes i vogël shërbimesh shpesh ka mjaft me një CRM; një biznes me stok, staf dhe kontabilitet zakonisht ka nevojë për ERP."}},{"@type":"Question","name":"A duhet që programi i biznesit ta fiskalizojë vetë faturën?","acceptedAnswer":{"@type":"Answer","text":"Faturat duhet të fiskalizohen sipas ligjit nr. 87/2019, por jo domosdoshmërisht nga i njëjti program që përdorni për menaxhimin. Fiskalizimin mund ta bëjë vetë sistemi, një ofrues i certifikuar i integruar brenda tij, ose një program fiskal që punon krahas tij. Pyesni furnitorin kush e fiskalizon faturën dhe nëse kjo është aktive sot për fatura reale."}},{"@type":"Question","name":"A mund t’i kaloj të dhënat nga Excel ose nga programi i vjetër?","acceptedAnswer":{"@type":"Answer","text":"Zakonisht po: klientët, artikujt, furnitorët dhe gjendjet hyrëse mund të importohen. Para se të nënshkruani, pyesni kush e bën importin, a kushton veç, dhe si i merrni të dhënat në formë të përdorshme nëse ndërroni sistem më vonë."}},{"@type":"Question","name":"Cloud apo server brenda biznesit?","acceptedAnswer":{"@type":"Answer","text":"Një sistem në cloud hapet nga kudo dhe përditësimet e backup-in i bën furnitori. Një server brenda biznesit ka kuptim kur interneti nuk është i qëndrueshëm ose kur arkat dhe ekranet e kuzhinës duhet të punojnë në rrjetin lokal. Në të dyja rastet, pyesni kush bën backup-in dhe kush ndërhyn kur diçka nuk punon."}},{"@type":"Question","name":"Për cilat biznese përshtatet Verto?","acceptedAnswer":{"@type":"Answer","text":"Verto CRM është për klinika dhe biznese shërbimesh me termine, Verto Business për biznese me stok, staf dhe kontabilitet, Paketa Hoteleri & Restorant për hotele dhe restorante, dhe Verto Call Center për ekipet që telefonojnë klientët. Verto nuk ka channel manager për hotelet dhe nuk i incizon thirrjet. Fiskalizimi në Verto do të vijë përmes një ofruesi të certifikuar dhe nuk është ende aktiv për fatura reale."}}]}a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","main",null,{"id":"kryesore","className":"page-guide","children":[[["$","script","0",{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$b"}}],["$","script","1",{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$c"}}]],"$Ld","$Le","$Lf"]}],["$L10"],"$L11"]}],"p":"$@12","v":null,"s":"$9"}}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"sisteme-menaxhimi-sipas-industrise","s":["de","en","imprint","it","kontakt","partnere","privacy","projekte","rreth-nesh","sherbime","si-punojme","verto"]},"h":65600,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(sq)","h":131120,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#000000"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Si të zgjidhni sistem menaxhimi për biznesin në Shqipëri"}],["$","meta","1",{"name":"description","content":"Udhëzues blerësi për sisteme menaxhimi në Shqipëri: çfarë i duhet hotelit, restorantit, dyqanit, magazinës, klinikës dhe call center-it, plus fiskalizimi."}],["$","meta","2",{"name":"author","content":"Z.E Digital Tech"}],["$","link","3",{"rel":"manifest","href":"/site.webmanifest"}],["$","meta","4",{"name":"keywords","content":"sisteme menaxhimi per biznese ne shqiperi, program per biznes, software per biznes shqiperi, program per hotel, program per restorant, program per dyqan, program per magazine, sistem menaxhimi klinike, crm call center, erp shqiperi, fiskalizimi i faturave"}],["$","meta","5",{"name":"robots","content":"index, follow"}],["$","link","6",{"rel":"canonical","href":"https://zedigital.tech/sisteme-menaxhimi-sipas-industrise.html"}],["$","link","7",{"rel":"alternate","hrefLang":"sq","href":"https://zedigital.tech/sisteme-menaxhimi-sipas-industrise.html"}],["$","link","8",{"rel":"alternate","hrefLang":"x-default","href":"https://zedigital.tech/sisteme-menaxhimi-sipas-industrise.html"}],["$","meta","9",{"property":"og:title","content":"Si të zgjidhni sistem menaxhimi për biznesin në Shqipëri | Z.E Digital Tech"}],["$","meta","10",{"property":"og:description","content":"Udhëzues blerësi për sisteme menaxhimi në Shqipëri: çfarë i duhet hotelit, restorantit, dyqanit, magazinës, klinikës dhe call center-it, plus fiskalizimi."}],["$","meta","11",{"property":"og:url","content":"https://zedigital.tech/sisteme-menaxhimi-sipas-industrise.html"}],["$","meta","12",{"property":"og:site_name","content":"Z.E Digital Tech"}],["$","meta","13",{"property":"og:locale","content":"sq_AL"}],["$","meta","14",{"property":"og:image","content":"https://zedigital.tech/og-image.png"}],["$","meta","15",{"property":"og:type","content":"website"}],["$","meta","16",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","17",{"name":"twitter:title","content":"Si të zgjidhni sistem menaxhimi për biznesin në Shqipëri | Z.E Digital Tech"}],["$","meta","18",{"name":"twitter:description","content":"Udhëzues blerësi për sisteme menaxhimi në Shqipëri: çfarë i duhet hotelit, restorantit, dyqanit, magazinës, klinikës dhe call center-it, plus fiskalizimi."}],["$","meta","19",{"name":"twitter:image","content":"https://zedigital.tech/og-image.png"}],["$","link","20",{"rel":"icon","href":"/favicon.ico","sizes":"48x48"}],["$","link","21",{"rel":"icon","href":"/icon-192.png","type":"image/png","sizes":"192x192"}],["$","link","22",{"rel":"apple-touch-icon","href":"/apple-touch-icon.png"}],["$","$L18","23",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":null,"s":"$9"}},"a":"$@1a","u":"$@1b","b":"Sn0V0YifAjBtEGB5baV2S"}
+1e:"/_next/static/chunks/3_fjy-pje7lh0.js"
+1f:"/_next/static/chunks/3l9f07ziv7t24.js"
+20:I[63119,["$1e","$1f"],"WriteForm"]
+22:I[97367,["$4"],"OutletBoundary"]
+d:["$","section",null,{"className":"ph ph--dark","data-tone":"dark","aria-labelledby":"h-page","children":["$","div",null,{"className":"ph-copy","children":[["$","div",null,{"className":"ph-over rise","style":{"--d":0},"children":["$","nav",null,{"className":"crumbs","aria-label":"Ku ndodheni","children":[["$","a",null,{"href":"/","children":"Kreu"}],["$","span",null,{"aria-hidden":"true","children":"/"}],["$","a",null,{"href":"/blog.html","children":"Udhëzues"}]]}]}],["$","div",null,{"className":"display display--p rise","style":{"--d":1},"children":[["$","h1",null,{"className":"h1-in","id":"h-page","children":"Si të zgjidhni sistemin e menaxhimit për biznesin, sipas industrisë"}],null]}],null,["$","p",null,{"className":"lede rise","style":{"--d":2},"children":["$","span",null,{"dangerouslySetInnerHTML":{"__html":"Për hotele, restorante, dyqane, magazina, klinika, zyra dhe call center: çfarë duhet të bëjë sistemi, çfarë t’i pyesni furnitorit dhe ku bëhen gabimet më shpesh."}}]}],["$","div",null,{"className":"actions actions--start rise","style":{"--d":3},"children":[["$","a",null,{"className":"btn","href":"https://wa.me/491626512788?text=P%C3%ABrsh%C3%ABndetje%20Z.E%20Digital%20Tech!%20Dua%20t%C3%AB%20flasim%20p%C3%ABr%20biznesin%20tim.","rel":"noopener","children":"Na shkruani në WhatsApp"}],["$","a",null,{"className":"more","href":"/verto/","children":["Verto: CRM dhe ERP në shqip, nga Z.E Digital Tech",["$","svg",null,{"viewBox":"0 0 7 12","aria-hidden":"true","children":["$","path",null,{"d":"M1 1l5 5-5 5"}]}]]}]]}]]}]}]
+1c:T4989,<section class="section-block prose">
+<h2 class="section-title">Përgjigjja e shkurtër</h2>
+<p>Nuk ka një program që i shkon mirë çdo biznesi. Sistemi i duhur varet nga puna e përditshme: një hotel ka nevojë për dhoma dhe rezervime, një restorant për arkë (POS) dhe kuzhinë, një dyqan ose magazinë për stok dhe blerje, një klinikë ose zyrë për termine dhe kartela klientësh, një call center për lista thirrjesh.</p>
+<p>Për çdo biznes në Shqipëri, sistemi duhet të punojë në shqip dhe në Lek, të njohë TVSH-në shqiptare dhe të ketë një zgjidhje të qartë për fiskalizimin e faturave. Më poshtë, për secilën industri: çfarë duhet të bëjë sistemi, çfarë t’i pyesni furnitorit dhe ku bëhen gabimet më shpesh. Në fund janë fiskalizimi, një listë kontrolli dhe pyetjet e shpeshta.</p>
+</section>
+<section class="section-block prose">
+<h2 class="section-title">Hotele dhe akomodim</h2>
+<p>Për një hotel, bujtinë ose kompleks apartamentesh, gjëja e parë është një pamje e saktë e dhomave: cila është e lirë, e zënë ose në pastrim. Pastaj vijnë rezervimet, check-in dhe check-out, dhe llogaria e mysafirit, ku duhet të shkojnë edhe restoranti, bari dhe shërbimet e tjera.</p>
+<p>Nëse dhomat i shitni edhe në platformat online të rezervimeve, ju duhet një channel manager: një program që e përditëson disponueshmërinë kudo njëherësh, që e njëjta dhomë të mos shitet dy herë.</p>
+<h3>Çfarë t’i pyesni furnitorit</h3>
+<ul class="guide-list">
+<li>A lidhet sistemi drejtpërdrejt me platformat ku shitni dhomat, apo ju duhet një channel manager më vete?</li>
+<li>A shkojnë restoranti, bari dhe shërbimet e tjera në të njëjtën llogari të mysafirit?</li>
+<li>Si trajtohen paradhëniet, anulimet dhe faturat për grupet ose agjencitë?</li>
+<li>A punon recepsioni kur bie interneti?</li>
+</ul>
+<h3>Gabime të zakonshme</h3>
+<ul class="guide-list">
+<li>Kalendari i platformave përditësohet me dorë dhe e njëjta dhomë shitet dy herë.</li>
+<li>Hoteli dhe restoranti mbajnë arka të ndara, dhe llogaria e mysafirit bashkohet me dorë në fund.</li>
+<li>Zgjidhet një program i huaj që nuk punon me TVSH-në shqiptare dhe me fiskalizimin.</li>
+</ul>
+<p>Për rezervimet që klienti i bën vetë nga faqja juaj, lexoni <a href="/sistem-rezervimi-online.html">si funksionon një sistem rezervimi online</a>.</p>
+</section>
+<section class="section-block prose">
+<h2 class="section-title">Restorante, bare dhe kafene (POS)</h2>
+<p>Një restorant ka nevojë për arkë (POS) në banak dhe në dorë të kamarierit, plan tavolinash, porosi që shkojnë direkt në kuzhinë ose në bar, në ekran ose si bono e printuar, stok që zbret me çdo pjatë ose pije të shitur dhe mbyllje turni me numërimin e arkës.</p>
+<p>Çdo shitje me para në dorë ose me kartë fiskalizohet në momentin e shitjes. Prandaj arka duhet të ketë një fiskalizim që punon sot për fatura reale, jo vetëm “së shpejti”.</p>
+<h3>Çfarë t’i pyesni furnitorit</h3>
+<ul class="guide-list">
+<li>A e merr kamarieri porosinë te tavolina, nga telefoni ose tableti?</li>
+<li>A ndahen porositë sipas stacionit, për shembull kuzhina dhe bari?</li>
+<li>A zbret stoku vetë me çdo shitje, me koston e saj?</li>
+<li>A krahasohet numërimi i arkës me shitjet e regjistruara në mbyllje të turnit?</li>
+<li>Çfarë ndodh me kuponin fiskal kur bie interneti?</li>
+</ul>
+<h3>Gabime të zakonshme</h3>
+<ul class="guide-list">
+<li>Arka zgjidhet vetëm nga çmimi, pa e provuar në një mbrëmje me shumë klientë.</li>
+<li>Stoku i barit dhe i kuzhinës mbahet në fletore, ndaj humbjet nuk shihen.</li>
+<li>Rolet nuk ndahen dhe kamarieri sheh shifrat e biznesit.</li>
+</ul>
+</section>
+<section class="section-block prose">
+<h2 class="section-title">Dyqane dhe retail</h2>
+<p>Një dyqan ose market ka nevojë për arkë me skaner barkodi, katalog produktesh me çmim dhe TVSH, stok që përputhet me raftin dhe blerje nga furnitorët. Për ushqimoret duhen edhe afatet e skadencës.</p>
+<p>Nëse shisni edhe online, stoku i dyqanit fizik dhe i dyqanit online duhet të jetë i njëjti, që një produkt i mbaruar të mos shitet sërish.</p>
+<h3>Çfarë t’i pyesni furnitorit</h3>
+<ul class="guide-list">
+<li>A llogarit sistemi koston e mallit të shitur, apo vetëm sasinë?</li>
+<li>A mban disa pika shitjeje ose magazina, secila me stokun e vet?</li>
+<li>Si bëhet inventarizimi fizik dhe si regjistrohen diferencat?</li>
+<li>A i dalin kontabilistit librat e shitjeve dhe të blerjeve pa i rishkruar?</li>
+</ul>
+<h3>Gabime të zakonshme</h3>
+<ul class="guide-list">
+<li>Arka nuk flet me kontabilitetin, dhe shitjet rishkruhen në fund të muajit.</li>
+<li>Nuk bëhet inventarizim, ndaj stoku në sistem ndryshon nga rafti.</li>
+<li>Çmimet dhe barkodet futen me dorë në dy programe të ndryshme.</li>
+</ul>
+<p>Nëse po mendoni për shitje online, lexoni udhëzuesin për <a href="/dyqan-online-shqiperi.html">dyqan online në Shqipëri</a>.</p>
+</section>
+<section class="section-block prose">
+<h2 class="section-title">Magazina dhe shpërndarje</h2>
+<p>Për një shpërndarës ose tregtar me shumicë, pjesa kryesore nuk është arka, por rruga e mallit: porosia te furnitori, hyrja në magazinë, kostoja e plotë me transportin dhe doganën, porositë e klientëve, fatura dhe arkëtimi.</p>
+<p>Shitjet me bankë mes dy bizneseve tatimpaguese bëhen me faturë elektronike, ndaj sistemi duhet ta trajtojë edhe këtë rast, jo vetëm kuponin e arkës.</p>
+<h3>Çfarë t’i pyesni furnitorit</h3>
+<ul class="guide-list">
+<li>A ndjek sistemi rrugën kërkesë, porosi blerjeje, fletëhyrje, faturë furnitori?</li>
+<li>A shpërndahen transporti dhe dogana në koston e mallit?</li>
+<li>A mban disa magazina, lote dhe afate skadence?</li>
+<li>A e rezervon porosia e klientit mallin, para se të faturohet?</li>
+<li>A tregon kush ju detyrohet dhe sa ditë ka që është vonuar?</li>
+<li>Nëse ju duhen vendndodhje rafti, planifikim rrugësh ose shitje nga furgoni, a i ka sistemi këto?</li>
+</ul>
+<h3>Gabime të zakonshme</h3>
+<ul class="guide-list">
+<li>Kostoja llogaritet pa transportin dhe doganën, ndaj marzhi duket më i madh se ç’është.</li>
+<li>Malli shitet dy herë, sepse porositë nuk e rezervojnë stokun.</li>
+<li>Borxhet e klientëve ndiqen në Excel dhe vonesat vihen re tepër vonë.</li>
+</ul>
+</section>
+<section class="section-block prose">
+<h2 class="section-title">Klinika dentare dhe mjekësore</h2>
+<p>Një klinikë ka nevojë për axhendën e çdo mjeku pa mbivendosje, kartelën e pacientit me historikun, kujtesa para terminit që ulin mungesat dhe fatura në Lek. Edhe faturat e shërbimeve fiskalizohen.</p>
+<p>Të dhënat shëndetësore janë të ndjeshme. Aksesi duhet të ndahet me role, dhe duhet ta dini qartë ku ruhen dhe kush i sheh.</p>
+<h3>Çfarë t’i pyesni furnitorit</h3>
+<ul class="guide-list">
+<li>A ka çdo mjek axhendën e vet, dhe a i sheh recepsioni të gjitha bashkë?</li>
+<li>A dërgohen kujtesat vetë, apo duhet t’i dërgojë dikush me dorë?</li>
+<li>A mund ta shohë recepsioni terminin pa parë kartelën mjekësore?</li>
+<li>Nëse ju duhen porosi laboratori, plane trajtimi me disa seanca ose planifikim salle, a i ka sistemi këto? Jo çdo sistem klinike i ka.</li>
+<li>Ku ruhen të dhënat e pacientëve, dhe si i merrni nëse ndërroni sistem?</li>
+</ul>
+<h3>Gabime të zakonshme</h3>
+<ul class="guide-list">
+<li>Terminet mbahen në WhatsApp dhe në fletore, dhe dy pacientë vijnë në të njëjtën orë.</li>
+<li>I gjithë stafi sheh gjithçka, sepse rolet nuk janë vendosur.</li>
+<li>Blihet sistemi para se të pyetet nëse ka pikërisht atë që përdor klinika çdo ditë.</li>
+</ul>
+</section>
+<section class="section-block prose">
+<h2 class="section-title">Shërbime profesionale dhe zyra</h2>
+<p>Zyrat e avokatisë, konsulencës, akademitë dhe bizneset e tjera të shërbimeve punojnë me klientë që kthehen: takime, dosje, oferta, fatura që shpesh përsëriten çdo muaj dhe ndjekje të pagesave.</p>
+<p>Zyrat e kontabilitetit kanë një nevojë tjetër: shumë kompani, secila me librat e veta, me një hyrje të vetme.</p>
+<h3>Çfarë t’i pyesni furnitorit</h3>
+<ul class="guide-list">
+<li>Si e faturoni punën: me shërbim, me abonim mujor apo me orë? Kontrolloni që sistemi e bën pikërisht këtë.</li>
+<li>A dalin ofertat dhe faturat periodike pa i rishkruar çdo herë?</li>
+<li>A shihet kush nuk ka paguar dhe sa kohë ka që pret?</li>
+<li>Për zyrat e kontabilitetit: a mbahen disa kompani me një hyrje, secila me librat e veta?</li>
+</ul>
+<h3>Gabime të zakonshme</h3>
+<ul class="guide-list">
+<li>Blihet një CRM shitjesh i ndërtuar për ekipe të mëdha, kur zyrës i duhen axhenda, kartela e klientit dhe fatura.</li>
+<li>Faturat mujore bëhen me dorë dhe ndonjëra harrohet.</li>
+</ul>
+<p>Për çfarë bën një CRM dhe kur ju mjafton, lexoni <a href="/crm-per-biznes.html">CRM për biznes</a>.</p>
+</section>
+<section class="section-block prose">
+<h2 class="section-title">Call center dhe ekipe shitjesh</h2>
+<p>Një call center ka nevojë për lista kontaktesh të ndara mes operatorëve, rezultatin e çdo thirrjeje, rithirrje që caktohen vetë dhe statistika për çdo operator.</p>
+<p>Kontaktet nga reklamat duhet të hyjnë vetë në listë, pa i kopjuar me dorë nga Excel. Nëse kontaktet vijnë nga Facebook dhe Instagram, lexoni edhe <a href="/reklama-facebook-instagram.html">si funksionojnë reklamat dhe çfarë të matni</a>.</p>
+<h3>Çfarë t’i pyesni furnitorit</h3>
+<ul class="guide-list">
+<li>A sheh çdo operator vetëm kontaktet e veta?</li>
+<li>A caktohet rithirrja vetë sipas rezultatit të thirrjes?</li>
+<li>Nga cilat burime hyjnë kontaktet direkt: formularët e reklamave, faqja, WhatsApp-i?</li>
+<li>A ju duhen telefonia dhe incizimi brenda sistemit, apo mjafton që operatori të telefonojë nga telefoni i vet?</li>
+</ul>
+<h3>Gabime të zakonshme</h3>
+<ul class="guide-list">
+<li>Kontaktet kopjohen nga Excel çdo ditë: disa thirren dy herë, disa asnjëherë.</li>
+<li>Matet vetëm numri i thirrjeve, jo rezultati i tyre.</li>
+</ul>
+</section>
+<section class="section-block prose">
+<h2 class="section-title">Fiskalizimi: çfarë duhet të bëjë çdo sistem që lëshon fatura</h2>
+<p>Në Shqipëri faturat fiskalizohen sipas ligjit nr. 87/2019 “Për faturën dhe sistemin e monitorimit të qarkullimit”. Programi i faturimit e nënshkruan faturën me certifikatën elektronike të biznesit dhe e dërgon në sistemin e tatimeve, i cili e verifikon dhe kthen një numër unik, NIVF-në. Fatura mban edhe kodin e sigurisë që krijon vetë programi (NSLF) dhe një kod QR, me të cilin blerësi e verifikon.</p>
+<ul class="guide-list">
+<li>Shitjet me para në dorë, ku hyjnë edhe pagesat me kartë, fiskalizohen në momentin e shitjes dhe kuponi i jepet blerësit.</li>
+<li>Shitjet pa para në dorë mes dy bizneseve tatimpaguese bëhen me faturë elektronike, përmes platformës qendrore të faturave.</li>
+<li>Edhe faturat korrigjuese, për kthime ose zbritje, fiskalizohen dhe i referohen faturës origjinale.</li>
+</ul>
+<p>Sistemi i menaxhimit nuk është domosdoshmërisht programi që fiskalizon. Fiskalizimin mund ta bëjë vetë sistemi, një ofrues i certifikuar i integruar brenda tij, ose një program fiskal që punon krahas. Ajo që duhet të dini para se të blini:</p>
+<ul class="guide-list">
+<li>Kush e fiskalizon faturën: vetë sistemi, një ofrues i integruar apo një program krahas?</li>
+<li>A është fiskalizimi aktiv sot për fatura reale, apo ende në testim ose “në plan”?</li>
+<li>Çfarë ndodh kur bie interneti, dhe si fiskalizohen faturat kur lidhja rikthehet?</li>
+<li>A kalojnë faturat e fiskalizuara vetë në librat e shitjeve dhe në kontabilitet?</li>
+</ul>
+<p>Për hollësitë, si kush detyrohet të fiskalizojë dhe çfarë ju duhet për të nisur, lexoni <a href="https://vertocrm.com/fiskalizimi" rel="noopener">udhëzuesin e fiskalizimit të faturave në Shqipëri</a> dhe pyesni kontabilistin tuaj.</p>
+</section>
+<section class="section-block prose">
+<h2 class="section-title">Si të zgjidhni: listë kontrolli</h2>
+<ol>
+<li><strong>Puna e përditshme.</strong> Shkruani një ditë pune: ku humbet koha dhe ku ndodhin gabimet. Nisni nga kjo, jo nga lista e veçorive.</li>
+<li><strong>Rregullat vendase.</strong> Shqip për stafin, fatura në Lek, TVSH sipas rregullave shqiptare dhe, nëse ju duhet kontabiliteti, plani kontabël shqiptar.</li>
+<li><strong>Fiskalizimi.</strong> Kush e bën dhe a është aktiv sot për fatura reale.</li>
+<li><strong>Të dhënat.</strong> A importohen nga Excel ose nga sistemi i vjetër, dhe si i eksportoni kur të doni.</li>
+<li><strong>Instalimi.</strong> Cloud apo server brenda biznesit, dhe kush bën përditësimet dhe backup-in.</li>
+<li><strong>Rolet.</strong> Kush sheh çfarë: kamarieri nuk ka pse ta shohë fitimin, recepsioni nuk ka pse ta shohë kartelën mjekësore.</li>
+<li><strong>Mbështetja.</strong> Kush përgjigjet në shqip kur diçka nuk punon, dhe si e kontaktoni.</li>
+<li><strong>Kostoja e plotë, me shkrim.</strong> Abonimi, konfigurimi, migrimi i të dhënave, trajnimi dhe mbështetja, veç e veç.</li>
+<li><strong>Prova.</strong> Shihni programin e vërtetë në një demo, mundësisht me shembuj nga biznesi juaj, para se të paguani.</li>
+</ol>
+<p>Nëse po zgjidhni edhe kompaninë që do ta vendosë dhe mbajë sistemin, lexoni <a href="/si-te-zgjidhni-kompani-software.html">si të zgjidhni një kompani software në Shqipëri</a>.</p>
+</section>
+<section class="section-block prose">
+<h2 class="section-title">Ku hyn Verto dhe ku jo</h2>
+<p><span class="brand-word">Verto</span> është sistemi i menaxhimit që ndërton <span class="brand-word">Z.E Digital Tech</span>, ndaj këtu jemi palë e interesuar. Ja ku përshtatet dhe ku jo, sipas asaj që shkruhet në faqet e produktit:</p>
+<ul class="guide-list">
+<li><strong>Klinika, spa, zyra avokatie dhe akademi:</strong> Verto CRM, me axhendë dhe termine, kartelë klienti ose pacienti, kujtesa dhe fatura në Lek. Verto CRM nuk ka stok, POS ose kontabilitet; këto vijnë me Verto Business.</li>
+<li><strong>Dyqane, magazina dhe kompani me staf:</strong> Verto Business, me kontabilitet sipas planit kontabël shqiptar, librat e TVSH-së dhe deklaratën mujore, inventar me disa magazina, lote dhe skadenca, blerje me fletëhyrje, kosto të shtuara si transporti dhe dogana, POS dhe paga. Verto e përgatit deklaratën e TVSH-së, por nuk e dorëzon: kontabilisti e dorëzon në e-Filing.</li>
+<li><strong>Hotele dhe restorante:</strong> Paketa Hoteleri &amp; Restorant, me dhomat dhe check-in, planin e tavolinave, POS për kamarierët, ekranet e kuzhinës dhe të barit dhe mbylljen e turnit. Verto nuk ka channel manager: nëse dhomat i shitni në platformat online, sinkronizimin duhet ta bëjë një program tjetër.</li>
+<li><strong>Call center:</strong> Verto Call Center, me listë thirrjesh, rezultate me rithirrje automatike, import nga Excel dhe kontakte nga Facebook dhe Instagram direkt në listë. Verto nuk telefonon vetë dhe nuk i incizon thirrjet: operatori telefonon nga telefoni i vet.</li>
+</ul>
+<p>Për fiskalizimin, sinqerisht: fiskalizimi në Verto do të vijë përmes një ofruesi të certifikuar dhe nuk është ende aktiv për fatura reale. Deri atëherë, programi juaj aktual i fiskalizimit mbetet në punë krahas Verto-s. Nëse ju duhet vetëm një arkë fiskale, pa stok dhe pa kontabilitet, Verto sot nuk është zgjidhja e duhur.</p>
+<p>Verto CRM blihet online me çmime fikse në Lek; Verto Business dhe Paketa Hoteleri &amp; Restorant vijnë me ofertë me shkrim, pasi shohim si punoni. Për modulet e Verto-s sipas industrisë, shihni <a href="https://vertocrm.com/software-biznesi" rel="noopener">sistemet e menaxhimit sipas industrisë në vertocrm.com</a>, ose faqen <a href="/verto/">Verto nga Z.E Digital Tech</a>.</p>
+</section>
+<section class="section-block">
+<h2 class="section-title">Pyetje të shpeshta</h2>
+<div class="faq-item"><h3>Cili është sistemi më i mirë i menaxhimit për një biznes në Shqipëri?</h3><p>Nuk ka një sistem që i shkon mirë çdo biznesi. Varet nga puna e përditshme: hotelet kanë nevojë për dhoma dhe rezervime, restorantet për arkë (POS) me kuzhinë dhe stok, dyqanet dhe magazinat për inventar dhe blerje, klinikat dhe zyrat për termine dhe kartela klientësh, call center-at për lista thirrjesh. Çdo sistem duhet të punojë në shqip dhe në Lek, me TVSH-në shqiptare dhe me një zgjidhje të qartë për fiskalizimin e faturave.</p></div>
+<div class="faq-item"><h3>Cili është ndryshimi mes CRM-së, POS-it dhe ERP-së?</h3><p>CRM-ja mban klientët, terminet, ofertat dhe ndjekjen e tyre. POS-i është arka ku bëhet shitja. ERP-ja lidh në një sistem shitjet, stokun, blerjet, kontabilitetin, TVSH-në dhe pagat. Një biznes i vogël shërbimesh shpesh ka mjaft me një CRM; një biznes me stok, staf dhe kontabilitet zakonisht ka nevojë për ERP.</p></div>
+<div class="faq-item"><h3>A duhet që programi i biznesit ta fiskalizojë vetë faturën?</h3><p>Faturat duhet të fiskalizohen sipas ligjit nr. 87/2019, por jo domosdoshmërisht nga i njëjti program që përdorni për menaxhimin. Fiskalizimin mund ta bëjë vetë sistemi, një ofrues i certifikuar i integruar brenda tij, ose një program fiskal që punon krahas tij. Pyesni furnitorin kush e fiskalizon faturën dhe nëse kjo është aktive sot për fatura reale.</p></div>
+<div class="faq-item"><h3>A mund t’i kaloj të dhënat nga Excel ose nga programi i vjetër?</h3><p>Zakonisht po: klientët, artikujt, furnitorët dhe gjendjet hyrëse mund të importohen. Para se të nënshkruani, pyesni kush e bën importin, a kushton veç, dhe si i merrni të dhënat në formë të përdorshme nëse ndërroni sistem më vonë.</p></div>
+<div class="faq-item"><h3>Cloud apo server brenda biznesit?</h3><p>Një sistem në cloud hapet nga kudo dhe përditësimet e backup-in i bën furnitori. Një server brenda biznesit ka kuptim kur interneti nuk është i qëndrueshëm ose kur arkat dhe ekranet e kuzhinës duhet të punojnë në rrjetin lokal. Në të dyja rastet, pyesni kush bën backup-in dhe kush ndërhyn kur diçka nuk punon.</p></div>
+<div class="faq-item"><h3>Për cilat biznese përshtatet Verto?</h3><p>Verto CRM është për klinika dhe biznese shërbimesh me termine, Verto Business për biznese me stok, staf dhe kontabilitet, Paketa Hoteleri & Restorant për hotele dhe restorante, dhe Verto Call Center për ekipet që telefonojnë klientët. Verto nuk ka channel manager për hotelet dhe nuk i incizon thirrjet. Fiskalizimi në Verto do të vijë përmes një ofruesi të certifikuar dhe nuk është ende aktiv për fatura reale.</p></div>
+</section>
+e:["$","section",null,{"data-tone":"light","className":"st st--white","children":["$","div",null,{"className":"st-in","data-reveal":true,"children":["$","div",null,{"className":"doc","children":[["$","div",null,{"className":"landing-body","dangerouslySetInnerHTML":{"__html":"$1c"}}],"$L1d"]}]}]}]
+21:[["$","source",null,{"type":"image/avif","srcSet":"/ze/close-1331.avif 1331w, /ze/close-2663.avif 2663w","sizes":"(max-width: 700px) 136vw, min(1240px, 90vw)"}],["$","source",null,{"type":"image/webp","srcSet":"/ze/close-1331.webp 1331w, /ze/close-2663.webp 2663w","sizes":"(max-width: 700px) 136vw, min(1240px, 90vw)"}],["$","img",null,{"src":"/ze/close-1331.jpg","srcSet":"/ze/close-1331.jpg 1331w, /ze/close-2663.jpg 2663w","sizes":"(max-width: 700px) 136vw, min(1240px, 90vw)","width":2663,"height":817,"alt":"","loading":"lazy","decoding":"async"}]]
+f:["$","section",null,{"className":"close","id":"shkruani","data-tone":"dark","data-closing":true,"aria-labelledby":"close-title","children":[["$","div",null,{"className":"close-copy","data-reveal":true,"children":[["$","h2",null,{"className":"display rise","id":"close-title","style":{"--d":0},"children":"Nuk jeni të sigurt çfarë ju duhet?"}],["$","p",null,{"className":"lede rise","style":{"--d":1},"children":["$","span",null,{"dangerouslySetInnerHTML":{"__html":"Na tregoni si punon biznesi juaj. Ju themi sinqerisht nëse Verto ka kuptim për ju, apo nëse ju mjafton diçka tjetër."}}]}],["$","div",null,{"className":"actions rise","style":{"--d":2},"children":["$","a",null,{"className":"btn btn--lg","href":"https://wa.me/491626512788?text=P%C3%ABrsh%C3%ABndetje%20Z.E%20Digital%20Tech%21%20Dua%20k%C3%ABshill%C3%AB%20p%C3%ABr%20nj%C3%AB%20sistem%20menaxhimi%20p%C3%ABr%20biznesin%20tim.","rel":"noopener","children":"Na shkruani në WhatsApp"}]}],["$","address",null,{"className":"rise","style":{"--d":3},"children":[["$","a",null,{"href":"tel:+491626512788","children":"+49 162 651 2788"}],["$","a",null,{"href":"mailto:contact@zedigital.tech","children":"contact@zedigital.tech"}]]}],["$","details",null,{"className":"write rise","style":{"--d":4},"children":[["$","summary",null,{"children":["Ose na shkruani këtu",["$","svg",null,{"viewBox":"0 0 7 12","aria-hidden":"true","children":["$","path",null,{"d":"M1 1l5 5-5 5"}]}]]}],["$","$L20",null,{"lang":"sq"}]]}],["$","p",null,{"className":"legal rise","style":{"--d":5},"children":"Z.E Digital Tech, shoqëri e regjistruar në Tiranë. NIPT M52231011N."}]]}],["$","figure",null,{"className":"stage close-stage","data-settle":true,"aria-hidden":"true","children":["$","picture",null,{"children":"$21"}]}]]}]
+10:["$","script","script-0",{"src":"/_next/static/chunks/3l9f07ziv7t24.js","async":true}]
+11:["$","$L22",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@23"}]}]
+1b:true
+9:300
+1d:["$","nav",null,{"className":"guide-links","aria-label":"Lexoni edhe","children":[["$","a",null,{"className":"more","href":"/verto/","children":["Verto: CRM dhe ERP në shqip, nga Z.E Digital Tech",["$","svg",null,{"viewBox":"0 0 7 12","aria-hidden":"true","children":["$","path",null,{"d":"M1 1l5 5-5 5"}]}]]}],[["$","a","/crm-per-biznes.html",{"className":"more","href":"/crm-per-biznes.html","children":["CRM për biznes",["$","svg",null,{"viewBox":"0 0 7 12","aria-hidden":"true","children":["$","path",null,{"d":"M1 1l5 5-5 5"}]}]]}],["$","a","/sistem-rezervimi-online.html",{"className":"more","href":"/sistem-rezervimi-online.html","children":["Sistem rezervimi online",["$","svg",null,{"viewBox":"0 0 7 12","aria-hidden":"true","children":["$","path",null,{"d":"M1 1l5 5-5 5"}]}]]}],["$","a","/si-te-zgjidhni-kompani-software.html",{"className":"more","href":"/si-te-zgjidhni-kompani-software.html","children":["Si të zgjidhni kompani software",["$","svg",null,{"viewBox":"0 0 7 12","aria-hidden":"true","children":["$","path",null,{"d":"M1 1l5 5-5 5"}]}]]}]]]}]
+23:null
+9:C
+1a:0
+7:"$undefined"
+19:"$undefined"
+12:"$undefined"

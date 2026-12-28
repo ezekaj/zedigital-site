@@ -1,0 +1,89 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+12:"ViewportBoundary"
+13:I[97367,["$4"],"$12"]
+14:"MetadataBoundary"
+15:I[97367,["$4"],"$14"]
+16:"$Sreact.suspense"
+17:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+b:T488,{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://zedigital.tech/si-te-zgjidhni-kompani-software.html#article","headline":"Si të zgjidhni një kompani software në Shqipëri","description":"Udhëzues praktik: çfarë të pyesni para se të zgjidhni një kompani software ose IT në Shqipëri. Punë të vërteta, mbajtja pas dorëzimit, të dhënat dhe oferta.","url":"https://zedigital.tech/si-te-zgjidhni-kompani-software.html","mainEntityOfPage":"https://zedigital.tech/si-te-zgjidhni-kompani-software.html","inLanguage":"sq","image":"https://zedigital.tech/og-image.png","datePublished":"2026-11-09","dateModified":"2026-11-19","author":{"@id":"https://zedigital.tech/#organization"},"publisher":{"@id":"https://zedigital.tech/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Kreu","item":"https://zedigital.tech/"},{"@type":"ListItem","position":2,"name":"Blogu","item":"https://zedigital.tech/blog.html"},{"@type":"ListItem","position":3,"name":"Si të zgjidhni një kompani software në Shqipëri","item":"https://zedigital.tech/si-te-zgjidhni-kompani-software.html"}]}]}c:T114e,<section class="section-block prose">
+<h2 class="section-title">Nisni nga problemi, jo nga teknologjia</h2>
+<p>Para se të flisni me ndonjë kompani, shkruani në një faqe çfarë doni të ndryshojë: cila punë bëhet me dorë, ku ndodhin gabimet, ku humbasin klientët. Nuk ka nevojë për terma teknikë. Një përshkrim i thjeshtë i një dite pune vlen më shumë se një listë me funksione.</p>
+<p>Një kompani e mirë pyet shumë para se të propozojë. Nëse dikush ju tregon programin e vet para se të kuptojë si punoni, ka shumë gjasa që t’ju shesë atë që ka, jo atë që ju duhet.</p>
+</section>
+<section class="section-block prose">
+<h2 class="section-title">Kërkoni punë të vërteta, me statusin e tyre</h2>
+<p>Kërkoni të shihni sisteme që punojnë, jo vetëm dizajne. Pyesni për secilin: a është në përdorim sot, në pilot apo ende në testim? Një kompani e ndershme jua thotë statusin pa e zbukuruar.</p>
+<p>Kini kujdes me shifrat pa kontekst, si “rritëm shitjet me kaq për qind”. Pyesni: për cilin klient, në çfarë periudhe dhe si u mat.</p>
+</section>
+<section class="section-block prose">
+<h2 class="section-title">Pyesni kush e mban sistemin pas dorëzimit</h2>
+<p>Një sistem nuk mbaron ditën që dorëzohet. Duhen përditësime, ndreqje dhe ndryshime kur ndryshon mënyra si punoni. Shumë probleme nisin kur kompania që e ndërtoi nuk përgjigjet më.</p>
+<ul class="guide-list">
+<li>Kush përgjigjet kur diçka nuk punon, dhe si e kontaktoni?</li>
+<li>Kush e hoston sistemin dhe kush paguan serverin?</li>
+<li>Si kushtojnë mirëmbajtja dhe ndryshimet e vogla?</li>
+<li>A e ndjek dikush që sistemi punon, apo e mësoni kur ankohet një klient?</li>
+</ul>
+</section>
+<section class="section-block prose">
+<h2 class="section-title">Të dhënat dhe kodi: kujt i përkasin?</h2>
+<p>Të dhënat e klientëve, faturat dhe stoku janë të biznesit tuaj. Pyesni ku ruhen, cilët ofrues të jashtëm përdoren dhe pse. Pyesni gjithashtu si i merrni të dhënat në formë të përdorshme nëse vendosni të ndaloni bashkëpunimin.</p>
+<p>Për kodin, kërkoni që në ofertë të shkruhet qartë kush e zotëron dhe çfarë të drejtash keni ju për ta përdorur.</p>
+</section>
+<section class="section-block prose">
+<h2 class="section-title">Gjuha, monedha dhe rregullat vendase</h2>
+<p>Një sistem për një biznes në Shqipëri duhet të flasë shqip për stafin, të punojë me lekë dhe të njohë rregullat vendase. Nëse sistemi lëshon fatura, pyesni si zgjidhet fiskalizimi dhe nëse është aktiv apo ende në testim. Për atë që duhet të bëjë sistemi në industrinë tuaj, nga hoteli te magazina, lexoni <a href="/sisteme-menaxhimi-sipas-industrise.html">si të zgjidhni sistemin e menaxhimit sipas industrisë</a>.</p>
+</section>
+<section class="section-block prose">
+<h2 class="section-title">Çfarë duhet të jetë e shkruar në ofertë</h2>
+<ul class="guide-list">
+<li>Çfarë ndërtohet saktësisht, dhe çfarë jo.</li>
+<li>Në çfarë radhe ndërtohet, me hapa që ju sjellin rezultat herët.</li>
+<li>Çfarë bëni ju dhe çfarë bën kompania.</li>
+<li>Kostoja e ndërtimit dhe kostoja e mbajtjes, veç e veç.</li>
+<li>Si trajtohen ndryshimet që kërkoni më vonë.</li>
+<li>Si ju dorëzohen të dhënat nëse ndaloni.</li>
+</ul>
+<p>Nisni me një hap të vogël që sjell rezultat të dukshëm. Kështu shihni si punon kompania para se të angazhoheni për më shumë.</p>
+</section>
+<section class="section-block prose">
+<h2 class="section-title">Shenja që duhet t’ju bëjnë të ndaleni</h2>
+<ul class="guide-list">
+<li>Ju premtojnë rezultate me shifra para se të shohin biznesin tuaj.</li>
+<li>Nuk mund t’ju tregojnë asgjë që punon sot.</li>
+<li>Oferta nuk thotë kush e mban sistemin pas dorëzimit.</li>
+<li>Nuk ju thonë ku ruhen të dhënat tuaja.</li>
+<li>Ju nxitojnë të vendosni sot.</li>
+</ul>
+</section>
+<section class="section-block prose">
+<h2 class="section-title">Si e bëjmë ne</h2>
+<p>Në <span class="brand-word">Z.E Digital Tech</span> nisim me diagnozë, ndërtojmë me hapa dhe pastaj qëndrojmë: e hostojmë sistemin, e ndjekim dhe e përmirësojmë. Çdo punë e tregojmë me statusin e saj të vërtetë te <a href="/projekte/">punët tona</a>. Nëse ju duhet një sistem që nuk e gjeni të gatshëm, lexoni për <a href="/sherbime/software-me-porosi/">software me porosi nga Z.E Digital Tech</a>.</p>
+</section>
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","main",null,{"id":"kryesore","className":"page-guide","children":[[["$","script","0",{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$b"}}]],["$","section",null,{"className":"ph ph--dark","data-tone":"dark","aria-labelledby":"h-page","children":["$","div",null,{"className":"ph-copy","children":[["$","div",null,{"className":"ph-over rise","style":{"--d":0},"children":["$","nav",null,{"className":"crumbs","aria-label":"Ku ndodheni","children":[["$","a",null,{"href":"/","children":"Kreu"}],["$","span",null,{"aria-hidden":"true","children":"/"}],["$","a",null,{"href":"/blog.html","children":"Udhëzues"}]]}]}],["$","div",null,{"className":"display display--p rise","style":{"--d":1},"children":[["$","h1",null,{"className":"h1-in","id":"h-page","children":"Si të zgjidhni një kompani software në Shqipëri"}],null]}],null,["$","p",null,{"className":"lede rise","style":{"--d":2},"children":["$","span",null,{"dangerouslySetInnerHTML":{"__html":"Pyetjet që ia vlen t’i bëni para se t’ia besoni biznesin tuaj një kompanie software ose IT, dhe përgjigjet që duhet të prisni."}}]}],["$","div",null,{"className":"actions actions--start rise","style":{"--d":3},"children":[["$","a",null,{"className":"btn","href":"https://wa.me/491626512788?text=P%C3%ABrsh%C3%ABndetje%20Z.E%20Digital%20Tech!%20Dua%20t%C3%AB%20flasim%20p%C3%ABr%20biznesin%20tim.","rel":"noopener","children":"Na shkruani në WhatsApp"}],["$","a",null,{"className":"more","href":"/sherbime/software-me-porosi/","children":["Shërbimi: software me porosi nga Z.E Digital Tech",["$","svg",null,{"viewBox":"0 0 7 12","aria-hidden":"true","children":["$","path",null,{"d":"M1 1l5 5-5 5"}]}]]}]]}]]}]}],["$","section",null,{"data-tone":"light","className":"st st--white","children":["$","div",null,{"className":"st-in","data-reveal":true,"children":["$","div",null,{"className":"doc","children":[["$","div",null,{"className":"landing-body","dangerouslySetInnerHTML":{"__html":"$c"}}],"$Ld"]}]}]}],"$Le"]}],["$Lf"],"$L10"]}],"p":"$@11","v":null,"s":"$9"}}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"si-te-zgjidhni-kompani-software","s":["de","en","imprint","it","kontakt","partnere","privacy","projekte","rreth-nesh","sherbime","si-punojme","verto"]},"h":65600,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(sq)","h":131120,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#000000"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Si të zgjidhni një kompani software në Shqipëri"}],["$","meta","1",{"name":"description","content":"Udhëzues praktik: çfarë të pyesni para se të zgjidhni një kompani software ose IT në Shqipëri. Punë të vërteta, mbajtja pas dorëzimit, të dhënat dhe oferta."}],["$","meta","2",{"name":"author","content":"Z.E Digital Tech"}],["$","link","3",{"rel":"manifest","href":"/site.webmanifest"}],["$","meta","4",{"name":"keywords","content":"kompani software ne tirane, software development albania, kompani it shqiperi, si te zgjidhni kompani software, software me porosi"}],["$","meta","5",{"name":"robots","content":"index, follow"}],["$","link","6",{"rel":"canonical","href":"https://zedigital.tech/si-te-zgjidhni-kompani-software.html"}],["$","link","7",{"rel":"alternate","hrefLang":"sq","href":"https://zedigital.tech/si-te-zgjidhni-kompani-software.html"}],["$","link","8",{"rel":"alternate","hrefLang":"x-default","href":"https://zedigital.tech/si-te-zgjidhni-kompani-software.html"}],["$","meta","9",{"property":"og:title","content":"Si të zgjidhni një kompani software në Shqipëri | Z.E Digital Tech"}],["$","meta","10",{"property":"og:description","content":"Udhëzues praktik: çfarë të pyesni para se të zgjidhni një kompani software ose IT në Shqipëri. Punë të vërteta, mbajtja pas dorëzimit, të dhënat dhe oferta."}],["$","meta","11",{"property":"og:url","content":"https://zedigital.tech/si-te-zgjidhni-kompani-software.html"}],["$","meta","12",{"property":"og:site_name","content":"Z.E Digital Tech"}],["$","meta","13",{"property":"og:locale","content":"sq_AL"}],["$","meta","14",{"property":"og:image","content":"https://zedigital.tech/og-image.png"}],["$","meta","15",{"property":"og:type","content":"website"}],["$","meta","16",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","17",{"name":"twitter:title","content":"Si të zgjidhni një kompani software në Shqipëri | Z.E Digital Tech"}],["$","meta","18",{"name":"twitter:description","content":"Udhëzues praktik: çfarë të pyesni para se të zgjidhni një kompani software ose IT në Shqipëri. Punë të vërteta, mbajtja pas dorëzimit, të dhënat dhe oferta."}],["$","meta","19",{"name":"twitter:image","content":"https://zedigital.tech/og-image.png"}],["$","link","20",{"rel":"icon","href":"/favicon.ico","sizes":"48x48"}],["$","link","21",{"rel":"icon","href":"/icon-192.png","type":"image/png","sizes":"192x192"}],["$","link","22",{"rel":"apple-touch-icon","href":"/apple-touch-icon.png"}],["$","$L17","23",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@18","v":null,"s":"$9"}},"a":"$@19","u":"$@1a","b":"Sn0V0YifAjBtEGB5baV2S"}
+1b:"/_next/static/chunks/3_fjy-pje7lh0.js"
+1c:"/_next/static/chunks/3l9f07ziv7t24.js"
+1d:I[63119,["$1b","$1c"],"WriteForm"]
+1f:I[97367,["$4"],"OutletBoundary"]
+d:["$","nav",null,{"className":"guide-links","aria-label":"Lexoni edhe","children":[["$","a",null,{"className":"more","href":"/sherbime/software-me-porosi/","children":["Shërbimi: software me porosi nga Z.E Digital Tech",["$","svg",null,{"viewBox":"0 0 7 12","aria-hidden":"true","children":["$","path",null,{"d":"M1 1l5 5-5 5"}]}]]}],[["$","a","/sherbime/software-me-porosi/",{"className":"more","href":"/sherbime/software-me-porosi/","children":["Software me porosi",["$","svg",null,{"viewBox":"0 0 7 12","aria-hidden":"true","children":["$","path",null,{"d":"M1 1l5 5-5 5"}]}]]}],["$","a","/projekte/",{"className":"more","href":"/projekte/","children":["Punët tona",["$","svg",null,{"viewBox":"0 0 7 12","aria-hidden":"true","children":["$","path",null,{"d":"M1 1l5 5-5 5"}]}]]}],["$","a","/si-punojme/",{"className":"more","href":"/si-punojme/","children":["Si punojmë",["$","svg",null,{"viewBox":"0 0 7 12","aria-hidden":"true","children":["$","path",null,{"d":"M1 1l5 5-5 5"}]}]]}]]]}]
+1e:[["$","source",null,{"type":"image/avif","srcSet":"/ze/close-1331.avif 1331w, /ze/close-2663.avif 2663w","sizes":"(max-width: 700px) 136vw, min(1240px, 90vw)"}],["$","source",null,{"type":"image/webp","srcSet":"/ze/close-1331.webp 1331w, /ze/close-2663.webp 2663w","sizes":"(max-width: 700px) 136vw, min(1240px, 90vw)"}],["$","img",null,{"src":"/ze/close-1331.jpg","srcSet":"/ze/close-1331.jpg 1331w, /ze/close-2663.jpg 2663w","sizes":"(max-width: 700px) 136vw, min(1240px, 90vw)","width":2663,"height":817,"alt":"","loading":"lazy","decoding":"async"}]]
+e:["$","section",null,{"className":"close","id":"shkruani","data-tone":"dark","data-closing":true,"aria-labelledby":"close-title","children":[["$","div",null,{"className":"close-copy","data-reveal":true,"children":[["$","h2",null,{"className":"display rise","id":"close-title","style":{"--d":0},"children":"Keni një sistem në mendje?"}],["$","p",null,{"className":"lede rise","style":{"--d":1},"children":["$","span",null,{"dangerouslySetInnerHTML":{"__html":"Na tregoni çfarë doni të ndryshojë. Ju themi sinqerisht nëse ka kuptim ta ndërtojmë, apo nëse diçka e gatshme mjafton."}}]}],["$","div",null,{"className":"actions rise","style":{"--d":2},"children":["$","a",null,{"className":"btn btn--lg","href":"https://wa.me/491626512788?text=P%C3%ABrsh%C3%ABndetje%20Z.E%20Digital%20Tech%21%20Dua%20t%C3%AB%20flasim%20p%C3%ABr%20nj%C3%AB%20sistem%20me%20porosi%20p%C3%ABr%20biznesin%20tim.","rel":"noopener","children":"Na shkruani në WhatsApp"}]}],["$","address",null,{"className":"rise","style":{"--d":3},"children":[["$","a",null,{"href":"tel:+491626512788","children":"+49 162 651 2788"}],["$","a",null,{"href":"mailto:contact@zedigital.tech","children":"contact@zedigital.tech"}]]}],["$","details",null,{"className":"write rise","style":{"--d":4},"children":[["$","summary",null,{"children":["Ose na shkruani këtu",["$","svg",null,{"viewBox":"0 0 7 12","aria-hidden":"true","children":["$","path",null,{"d":"M1 1l5 5-5 5"}]}]]}],["$","$L1d",null,{"lang":"sq"}]]}],["$","p",null,{"className":"legal rise","style":{"--d":5},"children":"Z.E Digital Tech, shoqëri e regjistruar në Tiranë. NIPT M52231011N."}]]}],["$","figure",null,{"className":"stage close-stage","data-settle":true,"aria-hidden":"true","children":["$","picture",null,{"children":"$1e"}]}]]}]
+f:["$","script","script-0",{"src":"/_next/static/chunks/3l9f07ziv7t24.js","async":true}]
+10:["$","$L1f",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@20"}]}]
+1a:true
+9:300
+20:null
+9:C
+19:0
+7:"$undefined"
+18:"$undefined"
+11:"$undefined"

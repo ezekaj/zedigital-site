@@ -1,0 +1,7 @@
+:HL["/_next/static/chunks/3ilenye2zxxyc.css","style"]
+:HL["/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/ec33ee2db8337cf3-s.p.3fktc8x8zr9e8.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"chatbot-asistent-zanor-ai","s":["de","en","imprint","it","kontakt","partnere","privacy","projekte","rreth-nesh","sherbime","si-punojme","verto"]},"h":65600,"c":"$Q3"}]]
+1:[["children",{"s":"(sq)","h":131120,"c":"$Q2"}]]
+0:{"b":"Sn0V0YifAjBtEGB5baV2S","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}

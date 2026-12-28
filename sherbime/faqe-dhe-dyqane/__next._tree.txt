@@ -1,0 +1,8 @@
+:HL["/_next/static/chunks/3ilenye2zxxyc.css","style"]
+:HL["/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/ec33ee2db8337cf3-s.p.3fktc8x8zr9e8.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"service","t":"d","k":"faqe-dhe-dyqane","s":[]},"h":65632,"c":"$Q4"}]]
+2:[["children",{"s":"sherbime","h":131136,"c":"$Q3"}]]
+1:[["children",{"s":"(sq)","h":131120,"c":"$Q2"}]]
+0:{"b":"Sn0V0YifAjBtEGB5baV2S","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}

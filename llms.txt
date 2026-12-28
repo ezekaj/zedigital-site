@@ -1,0 +1,53 @@
+# Z.E Digital Tech
+
+> Z.E Digital Tech is a software development company in Tirana, Albania. It builds custom software, AI automation, websites and online stores for businesses, and makes Verto, a CRM and ERP built for Albanian tax and accounting rules. The site is available in Albanian (default), English, Italian and German.
+
+- Location: Tirana, Albania
+- Contact: contact@zedigital.tech, +49 162 651 2788
+- Product: Verto (https://vertocrm.com)
+- Advertising partner: Prure Group (campaign management)
+
+## Services
+
+- [Custom software development in Albania](https://zedigital.tech/en/services/custom-software-development/): Custom software and web apps built, hosted and maintained from Tirana, for businesses in Albania and nearshore for companies in the UK, Ireland, the Nordics, the Netherlands, the US and the wider EU: Central European Time, work in English, written proposal and invoice in EUR.
+- [AI automation](https://zedigital.tech/en/services/ai-automation/): Invoices, reminders, confirmations and reports that run themselves.
+- [Web design and online stores](https://zedigital.tech/en/services/web-design/): Fast, mobile-first websites and stores connected to WhatsApp and Verto.
+- [Ads systems for Facebook and Instagram](https://zedigital.tech/en/services/facebook-instagram-ads/): Tracking, lead routing into the CRM, automatic follow-up and reporting. Campaigns run with partner Prure Group.
+- [Sofia, AI voice assistant](https://zedigital.tech/en/services/ai-voice-assistant/): Answers business calls in Albanian, gives information and logs requests. Currently in pilot.
+- [All services](https://zedigital.tech/en/services/)
+
+## Product
+
+- [Verto](https://zedigital.tech/en/verto/): Verto CRM for service businesses, and Verto Business (ERP) with accounting, VAT, stock, POS and payroll. Self-serve or managed.
+
+## Company
+
+- [About](https://zedigital.tech/en/about/)
+- [How we work](https://zedigital.tech/en/how-we-work/)
+- [Projects](https://zedigital.tech/en/projects/)
+- [Partners](https://zedigital.tech/en/partners/)
+- [Contact](https://zedigital.tech/en/contact/)
+
+## German
+
+- [Softwareentwicklung in Albanien](https://zedigital.tech/de/leistungen/individuelle-softwareentwicklung/): Nearshoring from Tirana for companies in Germany, Austria and Switzerland: same time zone, written proposal and invoice in EUR, development in stages, hosting and operation afterwards.
+- [Startseite](https://zedigital.tech/de/)
+- [KI-Automatisierung](https://zedigital.tech/de/leistungen/ki-automatisierung/)
+- [Kontakt](https://zedigital.tech/de/kontakt/): write in German; replies are in English.
+
+## Italian
+
+- [Sviluppo software in Albania](https://zedigital.tech/it/servizi/sviluppo-software-su-misura/): Software and web apps developed in Tirana for Italian companies: same time zone, written quote and invoice in EUR, development in stages, hosting and operation afterwards.
+- [Home](https://zedigital.tech/it/)
+- [Automazione con l’AI](https://zedigital.tech/it/servizi/automazione-ai/)
+- [Contatti](https://zedigital.tech/it/contatti/): write in Italian; replies are in English.
+
+## Albanian
+
+- [Kryefaqja](https://zedigital.tech/): Kompani software në Tiranë, Shqipëri.
+- [Shërbime](https://zedigital.tech/sherbime/)
+- [Software me porosi](https://zedigital.tech/sherbime/software-me-porosi/)
+- [Automatizim biznesi me AI](https://zedigital.tech/sherbime/automatizim/)
+- [Automatizimi i biznesit me AI: nga të nisni](https://zedigital.tech/automatizim-me-ai-nga-te-nisni.html)
+- [Faqe web dhe dyqane online](https://zedigital.tech/sherbime/faqe-dhe-dyqane/)
+- [Kontakt](https://zedigital.tech/kontakt/)

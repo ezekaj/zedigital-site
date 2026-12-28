@@ -1,0 +1,132 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+16:"ViewportBoundary"
+17:I[97367,["$4"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$4"],"$18"]
+1a:"$Sreact.suspense"
+1b:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+b:T48a,{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://zedigital.tech/reklama-facebook-instagram.html#article","headline":"Reklama në Facebook dhe Instagram: si funksionojnë dhe çfarë të matni","description":"Udhëzues për bizneset shqiptare: si funksionojnë reklamat në Facebook dhe Instagram, si zgjidhni qëllimin dhe cilat shifra ia vlen të matni.","url":"https://zedigital.tech/reklama-facebook-instagram.html","mainEntityOfPage":"https://zedigital.tech/reklama-facebook-instagram.html","inLanguage":"sq","image":"https://zedigital.tech/og-image.png","datePublished":"2026-11-09","dateModified":"2026-12-21","author":{"@id":"https://zedigital.tech/#organization"},"publisher":{"@id":"https://zedigital.tech/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Kreu","item":"https://zedigital.tech/"},{"@type":"ListItem","position":2,"name":"Blogu","item":"https://zedigital.tech/blog.html"},{"@type":"ListItem","position":3,"name":"Reklama në Facebook dhe Instagram: si funksionojnë dhe çfarë të matni","item":"https://zedigital.tech/reklama-facebook-instagram.html"}]}]}c:T630,{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"sq","mainEntity":[{"@type":"Question","name":"Sa kushton reklama në Facebook dhe Instagram?","acceptedAnswer":{"@type":"Answer","text":"Nuk ka një çmim fiks. Ju vendosni sa doni të shpenzoni në ditë ose gjithsej, dhe reklamat konkurrojnë në ankand për vëmendjen e njerëzve. Kosto për një mesazh ose një klient ndryshon sipas fushës, zonës, sezonit dhe cilësisë së reklamës, prandaj duhet matur te biznesi juaj."}},{"@type":"Question","name":"A më duhet një faqe interneti për të bërë reklama?","acceptedAnswer":{"@type":"Answer","text":"Jo domosdoshmërisht. Reklama mund të çojë drejt e te një bisedë në WhatsApp, Messenger ose Instagram, ose te një formular brenda platformës. Një faqe interneti ndihmon kur klienti do të lexojë më shumë para se të vendosë, ose kur shisni online."}},{"@type":"Question","name":"Pas sa kohësh duhet ta gjykoj një reklamë?","acceptedAnswer":{"@type":"Answer","text":"Jo pas një dite. Lëreni të punojë disa ditë pa e ndryshuar dhe shikoni kontaktet reale, jo vetëm klikimet. Nëse e ndryshoni çdo ditë, sistemi e nis mësimin nga e para dhe shifrat nuk krahasohen dot."}},{"@type":"Question","name":"Pse marr shumë pëlqime, por asnjë klient?","acceptedAnswer":{"@type":"Answer","text":"Zakonisht sepse reklama është vendosur me qëllim ndërveprimin ose shikueshmërinë. Meta gjen njerëz që pëlqejnë postime, jo njerëz që blejnë. Zgjidhni si qëllim mesazhet, kontaktet ose shitjet dhe bëni një ofertë të qartë."}}]}a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","main",null,{"id":"kryesore","className":"page-guide","children":[[["$","script","0",{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$b"}}],["$","script","1",{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$c"}}]],["$","section",null,{"className":"ph ph--dark","data-tone":"dark","aria-labelledby":"h-page","children":["$","div",null,{"className":"ph-copy","children":[["$","div",null,{"className":"ph-over rise","style":{"--d":0},"children":"$Ld"}],"$Le",null,"$Lf","$L10"]}]}],"$L11","$L12"]}],["$L13"],"$L14"]}],"p":"$@15","v":null,"s":"$9"}}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"reklama-facebook-instagram","s":["de","en","imprint","it","kontakt","partnere","privacy","projekte","rreth-nesh","sherbime","si-punojme","verto"]},"h":65600,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(sq)","h":131120,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#000000"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Si funksionojnë reklamat në Facebook dhe Instagram"}],["$","meta","1",{"name":"description","content":"Udhëzues për bizneset shqiptare: si funksionojnë reklamat në Facebook dhe Instagram, si zgjidhni qëllimin dhe cilat shifra ia vlen të matni."}],["$","meta","2",{"name":"author","content":"Z.E Digital Tech"}],["$","link","3",{"rel":"manifest","href":"/site.webmanifest"}],["$","meta","4",{"name":"keywords","content":"reklama ne facebook, reklama ne instagram, si funksionojne reklamat, meta ads, ndjekje kontaktesh nga reklamat"}],["$","meta","5",{"name":"robots","content":"index, follow"}],["$","link","6",{"rel":"canonical","href":"https://zedigital.tech/reklama-facebook-instagram.html"}],["$","link","7",{"rel":"alternate","hrefLang":"sq","href":"https://zedigital.tech/reklama-facebook-instagram.html"}],["$","link","8",{"rel":"alternate","hrefLang":"x-default","href":"https://zedigital.tech/reklama-facebook-instagram.html"}],["$","meta","9",{"property":"og:title","content":"Si funksionojnë reklamat në Facebook dhe Instagram | Z.E Digital Tech"}],["$","meta","10",{"property":"og:description","content":"Udhëzues për bizneset shqiptare: si funksionojnë reklamat në Facebook dhe Instagram, si zgjidhni qëllimin dhe cilat shifra ia vlen të matni."}],["$","meta","11",{"property":"og:url","content":"https://zedigital.tech/reklama-facebook-instagram.html"}],["$","meta","12",{"property":"og:site_name","content":"Z.E Digital Tech"}],["$","meta","13",{"property":"og:locale","content":"sq_AL"}],["$","meta","14",{"property":"og:image","content":"https://zedigital.tech/og-image.png"}],["$","meta","15",{"property":"og:type","content":"website"}],["$","meta","16",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","17",{"name":"twitter:title","content":"Si funksionojnë reklamat në Facebook dhe Instagram | Z.E Digital Tech"}],["$","meta","18",{"name":"twitter:description","content":"Udhëzues për bizneset shqiptare: si funksionojnë reklamat në Facebook dhe Instagram, si zgjidhni qëllimin dhe cilat shifra ia vlen të matni."}],["$","meta","19",{"name":"twitter:image","content":"https://zedigital.tech/og-image.png"}],["$","link","20",{"rel":"icon","href":"/favicon.ico","sizes":"48x48"}],["$","link","21",{"rel":"icon","href":"/icon-192.png","type":"image/png","sizes":"192x192"}],["$","link","22",{"rel":"apple-touch-icon","href":"/apple-touch-icon.png"}],["$","$L1b","23",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$9"}},"a":"$@1d","u":"$@1e","b":"Sn0V0YifAjBtEGB5baV2S"}
+21:"/_next/static/chunks/3_fjy-pje7lh0.js"
+22:"/_next/static/chunks/3l9f07ziv7t24.js"
+23:I[63119,["$21","$22"],"WriteForm"]
+25:I[97367,["$4"],"OutletBoundary"]
+d:["$","nav",null,{"className":"crumbs","aria-label":"Ku ndodheni","children":[["$","a",null,{"href":"/","children":"Kreu"}],["$","span",null,{"aria-hidden":"true","children":"/"}],["$","a",null,{"href":"/blog.html","children":"Udhëzues"}]]}]
+e:["$","div",null,{"className":"display display--p rise","style":{"--d":1},"children":[["$","h1",null,{"className":"h1-in","id":"h-page","children":"Reklama në Facebook dhe Instagram: si funksionojnë dhe çfarë të matni"}],null]}]
+f:["$","p",null,{"className":"lede rise","style":{"--d":2},"children":["$","span",null,{"dangerouslySetInnerHTML":{"__html":"Si funksionojnë reklamat në Meta, si të mos humbni para pas klikimit dhe cilat shifra tregojnë nëse reklama po sjell klientë."}}]}]
+10:["$","div",null,{"className":"actions actions--start rise","style":{"--d":3},"children":[["$","a",null,{"className":"btn","href":"https://wa.me/491626512788?text=P%C3%ABrsh%C3%ABndetje%20Z.E%20Digital%20Tech!%20Dua%20t%C3%AB%20flasim%20p%C3%ABr%20biznesin%20tim.","rel":"noopener","children":"Na shkruani në WhatsApp"}],["$","a",null,{"className":"more","href":"/sherbime/reklama-ai/","children":["Shërbimi: teknologjia pas reklamave, nga kontakti te raporti",["$","svg",null,{"viewBox":"0 0 7 12","aria-hidden":"true","children":["$","path",null,{"d":"M1 1l5 5-5 5"}]}]]}]]}]
+1f:T219c,<section class="section-block prose">
+<h2 class="section-title">Si funksionojnë, shkurt</h2>
+<p>Reklamat në Facebook dhe Instagram drejtohen nga i njëjti vend, Ads Manager i Meta-s. Ju zgjidhni qëllimin, kë doni të arrini, buxhetin dhe reklamën (video ose foto me tekst). Meta vendos kujt t’ia shfaqë reklamën, duke kërkuar njerëzit që ka më shumë gjasa të bëjnë atë që i kërkuat.</p>
+<p>Kjo do të thotë që qëllimi që zgjidhni ka rëndësi të madhe: Meta optimizon për atë, jo për atë që keni në mendje.</p>
+</section>
+<section class="section-block prose">
+<h2 class="section-title">Zgjidhni një qëllim të vetëm</h2>
+<p>Pyetja e parë është: çfarë doni që të bëjë njeriu pasi sheh reklamën?</p>
+<ul class="guide-list">
+<li><strong>T’ju shkruajë</strong> në WhatsApp, Messenger ose Instagram.</li>
+<li><strong>Të lërë kontaktin</strong> në një formular.</li>
+<li><strong>Të vizitojë faqen</strong> tuaj ose dyqanin online.</li>
+</ul>
+<p>Nëse doni mesazhe, zgjidhni një qëllim për mesazhe, jo pëlqime. Pëlqimet duken mirë, por rrallë e paguajnë qiranë.</p>
+</section>
+<section class="section-block prose">
+<h2 class="section-title">“Promovo postimin” apo Ads Manager?</h2>
+<p>Butoni “Promovo postimin” (Boost) është rruga më e shpejtë: merr një postim që e keni publikuar dhe ia shfaq më shumë njerëzve. Është i thjeshtë, por ju jep më pak kontroll.</p>
+<p>Ads Manager kërkon pak më shumë kohë, por aty zgjidhni qëllimin me saktësi, provoni disa reklama krah për krah dhe shihni sa kushtoi secila. Nëse doni që më shumë njerëz ta shohin një postim, mjafton promovimi. Nëse doni mesazhe, kontakte ose shitje, përdorni Ads Manager.</p>
+</section>
+<section class="section-block prose">
+<h2 class="section-title">Çfarë e bën një reklamë të punojë</h2>
+<ul class="guide-list">
+<li>Në sekondat e para duket qartë çfarë ofroni.</li>
+<li>Një ofertë e vetme, jo gjithë katalogu.</li>
+<li>Shqip i thjeshtë, si flasin klientët tuaj.</li>
+<li>Video vertikale e shkurtër, që lexohet edhe pa zë.</li>
+<li>Pamje të vërteta të produktit ose të vendit tuaj.</li>
+</ul>
+<p>Kur një element është krijuar me AI, shënojeni sipas rregullave të platformës. Klientët e kuptojnë kur diçka nuk është e vërtetë, dhe besimi humbet shpejt.</p>
+</section>
+<section class="section-block prose">
+<h2 class="section-title">Pas klikimit fillon puna e vërtetë</h2>
+<p>Reklama paguan për një bisedë. Biznesi duhet ta kthejë atë bisedë në klient. Shumë para humbin këtu: mesazhet mbeten pa përgjigje për orë të tëra, kontakti ftohet dhe askush nuk e ndjek më.</p>
+<p>Para se të rrisni buxhetin, sigurohuni që çdo kontakt merr përgjigje shpejt, shënohet në një listë dhe ka një hap të radhës: një telefonatë, një ofertë ose një rezervim.</p>
+</section>
+<section class="section-block prose">
+<h2 class="section-title">Çfarë të matni</h2>
+<ul class="guide-list">
+<li><strong>Kosto për rezultat</strong>: sa ju kushton një mesazh ose një kontakt, sipas qëllimit që zgjodhët.</li>
+<li><strong>Kontakte reale</strong>: sa njerëz ju shkruan vërtet për të blerë, jo sa klikuan.</li>
+<li><strong>Klientë</strong>: sa nga këto kontakte blenë ose rezervuan. Kjo kërkon që kontaktet t’i shënoni diku.</li>
+<li><strong>Kosto për klient</strong>: shpenzimi i reklamës pjesëtuar me klientët që solli.</li>
+<li><strong>Cila reklamë</strong>: krahasoni reklamat me njëra-tjetrën, jo me ndjenjën.</li>
+<li><strong>Frekuenca</strong>: sa herë e ka parë i njëjti njeri reklamën. Kur rritet shumë, reklama lodh.</li>
+</ul>
+<p>Pëlqimet, shikimet dhe numri i ndjekësve janë tregues ndihmës, jo qëllim. Shifra që ka rëndësi është sa klientë erdhën dhe sa kushtoi secili.</p>
+</section>
+<section class="section-block prose">
+<h2 class="section-title">Një shembull llogaritjeje</h2>
+<p>Shifrat më poshtë janë vetëm për të treguar llogarinë, jo premtim dhe as mesatare tregu. Vendosni shifrat tuaja.</p>
+<ul class="guide-list">
+<li>Shpenzoni <strong>10.000 lekë</strong> dhe merrni <strong>25 mesazhe</strong>: çdo mesazh ju kushton 400 lekë.</li>
+<li>Nga 25 mesazhet, <strong>5 njerëz blejnë</strong>: çdo klient ju kushton 2.000 lekë.</li>
+<li>Nëse fitimi juaj nga një klient është më i madh se 2.000 lekë, reklama e mbulon veten. Nëse jo, duhet ndryshuar oferta, reklama ose mënyra si u përgjigjeni mesazheve.</li>
+</ul>
+<p>Vini re: me të njëjtin buxhet, nëse blejnë 10 veta në vend të 5, kosto për klient bie përgjysmë. Shpesh fitohet më shumë duke u përgjigjur më mirë sesa duke shtuar buxhetin.</p>
+</section>
+<section class="section-block prose">
+<h2 class="section-title">Buxheti dhe kontrolli</h2>
+<p>Vendosni një kufi shpenzimi për llogarinë e reklamave, që shpenzimi të mos kalojë kurrë shumën që keni vendosur. Askush, as agjencia, nuk duhet ta ndryshojë buxhetin pa miratimin tuaj.</p>
+<p>Pas një reklame të re ose një ndryshimi të madh, Meta ka nevojë për kohë dhe të dhëna që të mësojë kujt t’ia shfaqë. Ndryshimet e përditshme e nisin mësimin nga e para. Jepini kohë dhe gjykoni mbi shifrat e disa ditëve, jo të një dite.</p>
+</section>
+<section class="section-block prose">
+<h2 class="section-title">Kontrolli para se ta ndizni reklamën</h2>
+<ul class="guide-list">
+<li>Qëllimi është ai që doni vërtet: mesazh, kontakt ose shitje.</li>
+<li>Zona ku shfaqet reklama është zona ku punoni ose dërgoni.</li>
+<li>Dihet kush u përgjigjet mesazheve, edhe në mbrëmje dhe në fundjavë.</li>
+<li>Faqja ose formulari hapet mirë në telefon.</li>
+<li>Kufiri i shpenzimit është vendosur në llogari.</li>
+<li>Keni një vend ku shënoni çdo kontakt dhe si përfundoi.</li>
+</ul>
+</section>
+<section class="section-block prose">
+<h2 class="section-title">Rregulla që duhen ditur</h2>
+<p>Meta ka rregulla për reklamat. Disa kategori, si punësimi, kreditë, banesat dhe çështjet shoqërore ose politike, kanë kufizime të veçanta. Teksti i reklamës nuk duhet t’i drejtohet njeriut për tipare personale, si shëndeti. Dhe të dhëna shëndetësore të klientëve nuk duhet t’u dërgohen platformave të reklamave.</p>
+</section>
+<section class="section-block prose">
+<h2 class="section-title">Kush i drejton fushatat</h2>
+<p>Nëse kërkoni dikë që t’jua drejtojë fushatat dhe të përgatisë kreativët, partneri ynë për marketingun është agjencia <a href="https://www.pruregroup.com">Prure Group</a>. Ata merren me reklamat; ne ndërtojmë teknologjinë pas tyre.</p>
+</section>
+<section class="section-block prose">
+<h2 class="section-title">Çfarë bëjmë ne</h2>
+<p>Në <span class="brand-word">Z.E Digital Tech</span> ndërtojmë sistemin që punon pas reklamave: çdo kontakt regjistrohet, merr përgjigje dhe hyn në CRM, dhe ju merrni një raport javor: sa kontakte erdhën, sa u bënë klientë dhe nga cila reklamë. Asnjë lek nuk shpenzohet pa miratimin tuaj. Lexoni më shumë për <a href="/sherbime/reklama-ai/">teknologjinë pas reklamave</a>.</p>
+</section>
+<section class="section-block">
+<h2 class="section-title">Pyetje të shpeshta</h2>
+<div class="faq-item"><h3>Sa kushton reklama në Facebook dhe Instagram?</h3><p>Nuk ka një çmim fiks. Ju vendosni sa doni të shpenzoni në ditë ose gjithsej, dhe reklamat konkurrojnë në ankand për vëmendjen e njerëzve. Kosto për një mesazh ose një klient ndryshon sipas fushës, zonës, sezonit dhe cilësisë së reklamës, prandaj duhet matur te biznesi juaj.</p></div>
+<div class="faq-item"><h3>A më duhet një faqe interneti për të bërë reklama?</h3><p>Jo domosdoshmërisht. Reklama mund të çojë drejt e te një bisedë në WhatsApp, Messenger ose Instagram, ose te një formular brenda platformës. Një faqe interneti ndihmon kur klienti do të lexojë më shumë para se të vendosë, ose kur shisni online.</p></div>
+<div class="faq-item"><h3>Pas sa kohësh duhet ta gjykoj një reklamë?</h3><p>Jo pas një dite. Lëreni të punojë disa ditë pa e ndryshuar dhe shikoni kontaktet reale, jo vetëm klikimet. Nëse e ndryshoni çdo ditë, sistemi e nis mësimin nga e para dhe shifrat nuk krahasohen dot.</p></div>
+<div class="faq-item"><h3>Pse marr shumë pëlqime, por asnjë klient?</h3><p>Zakonisht sepse reklama është vendosur me qëllim ndërveprimin ose shikueshmërinë. Meta gjen njerëz që pëlqejnë postime, jo njerëz që blejnë. Zgjidhni si qëllim mesazhet, kontaktet ose shitjet dhe bëni një ofertë të qartë.</p></div>
+</section>
+11:["$","section",null,{"data-tone":"light","className":"st st--white","children":["$","div",null,{"className":"st-in","data-reveal":true,"children":["$","div",null,{"className":"doc","children":[["$","div",null,{"className":"landing-body","dangerouslySetInnerHTML":{"__html":"$1f"}}],"$L20"]}]}]}]
+24:[["$","source",null,{"type":"image/avif","srcSet":"/ze/close-1331.avif 1331w, /ze/close-2663.avif 2663w","sizes":"(max-width: 700px) 136vw, min(1240px, 90vw)"}],["$","source",null,{"type":"image/webp","srcSet":"/ze/close-1331.webp 1331w, /ze/close-2663.webp 2663w","sizes":"(max-width: 700px) 136vw, min(1240px, 90vw)"}],["$","img",null,{"src":"/ze/close-1331.jpg","srcSet":"/ze/close-1331.jpg 1331w, /ze/close-2663.jpg 2663w","sizes":"(max-width: 700px) 136vw, min(1240px, 90vw)","width":2663,"height":817,"alt":"","loading":"lazy","decoding":"async"}]]
+12:["$","section",null,{"className":"close","id":"shkruani","data-tone":"dark","data-closing":true,"aria-labelledby":"close-title","children":[["$","div",null,{"className":"close-copy","data-reveal":true,"children":[["$","h2",null,{"className":"display rise","id":"close-title","style":{"--d":0},"children":"Doni t’i shohim bashkë reklamat tuaja?"}],["$","p",null,{"className":"lede rise","style":{"--d":1},"children":["$","span",null,{"dangerouslySetInnerHTML":{"__html":"Na tregoni çfarë reklamoni dhe ku humbasin kontaktet. Ju themi sinqerisht çfarë do të ndryshonim."}}]}],["$","div",null,{"className":"actions rise","style":{"--d":2},"children":["$","a",null,{"className":"btn btn--lg","href":"https://wa.me/491626512788?text=P%C3%ABrsh%C3%ABndetje%20Z.E%20Digital%20Tech%21%20Dua%20t%C3%AB%20flasim%20p%C3%ABr%20reklamat%20n%C3%AB%20Facebook%20dhe%20Instagram%20p%C3%ABr%20biznesin%20tim.","rel":"noopener","children":"Na shkruani në WhatsApp"}]}],["$","address",null,{"className":"rise","style":{"--d":3},"children":[["$","a",null,{"href":"tel:+491626512788","children":"+49 162 651 2788"}],["$","a",null,{"href":"mailto:contact@zedigital.tech","children":"contact@zedigital.tech"}]]}],["$","details",null,{"className":"write rise","style":{"--d":4},"children":[["$","summary",null,{"children":["Ose na shkruani këtu",["$","svg",null,{"viewBox":"0 0 7 12","aria-hidden":"true","children":["$","path",null,{"d":"M1 1l5 5-5 5"}]}]]}],["$","$L23",null,{"lang":"sq"}]]}],["$","p",null,{"className":"legal rise","style":{"--d":5},"children":"Z.E Digital Tech, shoqëri e regjistruar në Tiranë. NIPT M52231011N."}]]}],["$","figure",null,{"className":"stage close-stage","data-settle":true,"aria-hidden":"true","children":["$","picture",null,{"children":"$24"}]}]]}]
+13:["$","script","script-0",{"src":"/_next/static/chunks/3l9f07ziv7t24.js","async":true}]
+14:["$","$L25",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@26"}]}]
+1e:true
+9:300
+20:["$","nav",null,{"className":"guide-links","aria-label":"Lexoni edhe","children":[["$","a",null,{"className":"more","href":"/sherbime/reklama-ai/","children":["Shërbimi: teknologjia pas reklamave, nga kontakti te raporti",["$","svg",null,{"viewBox":"0 0 7 12","aria-hidden":"true","children":["$","path",null,{"d":"M1 1l5 5-5 5"}]}]]}],[["$","a","/sherbime/reklama-ai/",{"className":"more","href":"/sherbime/reklama-ai/","children":["Teknologji për reklamat",["$","svg",null,{"viewBox":"0 0 7 12","aria-hidden":"true","children":["$","path",null,{"d":"M1 1l5 5-5 5"}]}]]}],["$","a","https://www.pruregroup.com",{"className":"more","href":"https://www.pruregroup.com","rel":"noopener","children":["Prure Group, partneri për fushatat",["$","svg",null,{"viewBox":"0 0 7 12","aria-hidden":"true","children":["$","path",null,{"d":"M1 1l5 5-5 5"}]}]]}],["$","a","/projekte/#reklama",{"className":"more","href":"/projekte/#reklama","children":["Sistemi ynë i reklamave",["$","svg",null,{"viewBox":"0 0 7 12","aria-hidden":"true","children":["$","path",null,{"d":"M1 1l5 5-5 5"}]}]]}],["$","a","/crm-per-biznes.html",{"className":"more","href":"/crm-per-biznes.html","children":["CRM për biznes",["$","svg",null,{"viewBox":"0 0 7 12","aria-hidden":"true","children":["$","path",null,{"d":"M1 1l5 5-5 5"}]}]]}]]]}]
+26:null
+9:C
+1d:0
+7:"$undefined"
+1c:"$undefined"
+15:"$undefined"
