@@ -4,4 +4,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"si-te-zgjidhni-kompani-software","s":["de","en","imprint","it","kontakt","partnere","privacy","projekte","rreth-nesh","sherbime","si-punojme","verto"]},"h":65600,"c":"$Q3"}]]
 1:[["children",{"s":"(sq)","h":131120,"c":"$Q2"}]]
-0:{"b":"hc8xEgQ5e0tpyUBN5vZjZ","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"YXh0Vx08seeBTuIP3CefK","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
